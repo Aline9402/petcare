@@ -1,0 +1,196 @@
+:root {
+    --bg-color: #fdfaf3;
+    --primary-color: #4a3427;
+    --accent-color: #9c7c5d;
+    --blob-green: #cad1b4;
+    --blob-orange: #e5b38a;
+    --blob-brown: #c49a7f;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+    overflow-x: hidden;
+}
+
+/* Navegação */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 10%;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--primary-color);
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.btn-nav {
+    background: var(--primary-color);
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    min-height: 80vh;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.8;
+}
+
+/* Visual - Blobs */
+.hero-image, .service-visual {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blob-bg {
+    position: absolute;
+    width: 100%;
+    height: 450px;
+    z-index: -1;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
+.color-top { background-color: var(--blob-green); }
+.color-mid { background-color: var(--blob-orange); }
+.color-bottom { background-color: var(--blob-brown); }
+
+img {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* Botões */
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-secondary {
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Seção de Serviços */
+.services {
+    padding: 100px 10%;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 120px;
+}
+
+.service-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.service-content {
+    flex: 1;
+    padding: 0 50px;
+}
+
+.service-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.about {
+    text-align: center;
+    padding: 80px 10%; /* Ajustado padding lateral */
+    background: var(--blob-green);
+    border-radius: 60px; /* Bordas mais arredondadas como no estilo orgânico */
+    margin: 0 10% 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza itens no eixo horizontal */
+    justify-content: center;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    width: 100%; /* Garante que o texto ocupe a largura e centralize */
+}
+
+.about p {
+    opacity: 0.8;
+    line-height: 1.7;
+    max-width: 800px; /* Limita a largura do parágrafo para melhor leitura */
+    margin: 0 auto; /* Centraliza o bloco de texto */
+}
+
+/* Footer - Centralizado */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 60px 20px;
+    opacity: 0.6;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .hero, .service-item {
+        flex-direction: column !important;
+        text-align: center;
+    }
+    .hero-text, .service-content {
+        padding: 0;
+        margin-bottom: 50px;
+    }
+    .hero-text h1 { font-size: 2.5rem; }
+    .blob-bg { height: 300px; }
+}
